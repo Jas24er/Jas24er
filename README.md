@@ -76,41 +76,41 @@
 <table width="100%">
   <thead>
     <tr>
-      <th width="23%" align="left">Category</th>
+      <th width="18%" align="left">Category</th>
       <th width="35%" align="left">Stack</th>
-      <th width="42%" align="left">Technologies</th>
+      <th width="47%" align="left">Focus</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td align="left"><strong>Languages</strong></td>
-      <td align="left"><img src="https://skillicons.dev/icons?i=ts,js,java,py" height="38" alt="TypeScript, JavaScript, Java, Python"></td>
-      <td align="left"><code>TypeScript</code> <code>JavaScript</code> <code>Java</code> <code>Python</code></td>
+      <td align="left"><img src="https://skillicons.dev/icons?i=ts,js,java,py" height="38" alt="TypeScript, JavaScript, Java, Python"><br><sub>TypeScript · JavaScript · Java · Python</sub></td>
+      <td align="left">Type-safe web applications, backend services, and AI scripting</td>
     </tr>
     <tr>
       <td align="left"><strong>Frontend</strong></td>
-      <td align="left"><img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,html,css" height="38" alt="React, Next.js, Vite, Tailwind CSS, HTML, CSS"></td>
-      <td align="left"><code>React</code> <code>Next.js</code> <code>Vite</code> <code>Tailwind CSS</code> <code>HTML</code> <code>CSS</code></td>
+      <td align="left"><img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,html,css" height="38" alt="React, Next.js, Vite, Tailwind CSS, HTML, CSS"><br><sub>React · Next.js · Vite · Tailwind CSS · HTML · CSS</sub></td>
+      <td align="left">Responsive UIs, SSR apps, dashboards, and installable PWAs</td>
     </tr>
     <tr>
       <td align="left"><strong>Backend</strong></td>
-      <td align="left"><img src="https://skillicons.dev/icons?i=nodejs,maven" height="38" alt="Node.js, Maven">&#8201; <img src="assets/icons/tomcat.svg" height="38" alt="Apache Tomcat">&#8201; <img src="assets/icons/jakartaee.svg" height="38" alt="Jakarta EE"></td>
-      <td align="left"><code>Node.js</code> <code>Maven</code> <code>Apache Tomcat</code> <code>Jakarta EE</code></td>
+      <td align="left"><img src="https://skillicons.dev/icons?i=nodejs,maven" height="38" alt="Node.js, Maven">&#8201; <img src="assets/icons/tomcat.svg" height="38" alt="Apache Tomcat">&#8201; <img src="assets/icons/jakartaee.svg" height="38" alt="Jakarta EE"><br><sub>Node.js · Maven · Apache Tomcat · Jakarta EE</sub></td>
+      <td align="left">REST APIs, role-based access control, and Java EE web apps</td>
     </tr>
     <tr>
       <td align="left"><strong>Database</strong></td>
-      <td align="left"><img src="https://skillicons.dev/icons?i=postgres,prisma" height="38" alt="PostgreSQL, Prisma">&#8201; <img src="assets/icons/sqlserver.svg" height="38" alt="Microsoft SQL Server"></td>
-      <td align="left"><code>PostgreSQL</code> <code>Prisma</code> <code>Microsoft SQL Server</code></td>
+      <td align="left"><img src="https://skillicons.dev/icons?i=postgres,prisma" height="38" alt="PostgreSQL, Prisma">&#8201; <img src="assets/icons/sqlserver.svg" height="38" alt="Microsoft SQL Server"><br><sub>PostgreSQL · Prisma · Microsoft SQL Server</sub></td>
+      <td align="left">Relational schema design, migrations, and inventory tracking</td>
     </tr>
     <tr>
       <td align="left"><strong>DevOps &amp; cloud</strong></td>
-      <td align="left"><img src="https://skillicons.dev/icons?i=githubactions,azure,vercel" height="38" alt="GitHub Actions, Azure, Vercel"></td>
-      <td align="left"><code>GitHub Actions</code> <code>Azure</code> <code>Vercel</code></td>
+      <td align="left"><img src="https://skillicons.dev/icons?i=githubactions,azure,vercel" height="38" alt="GitHub Actions, Azure, Vercel"><br><sub>GitHub Actions · Azure · Vercel</sub></td>
+      <td align="left">Automated CI pipelines, cloud hosting, and fast web deploys</td>
     </tr>
     <tr>
       <td align="left"><strong>Tools</strong></td>
-      <td align="left"><img src="https://skillicons.dev/icons?i=git,github,vscode,vitest" height="38" alt="Git, GitHub, VS Code, Vitest"></td>
-      <td align="left"><code>Git</code> <code>GitHub</code> <code>VS Code</code> <code>Vitest</code></td>
+      <td align="left"><img src="https://skillicons.dev/icons?i=git,github,vscode,vitest" height="38" alt="Git, GitHub, VS Code, Vitest"><br><sub>Git · GitHub · VS Code · Vitest</sub></td>
+      <td align="left">Version control, automated testing, and reproducible checks</td>
     </tr>
   </tbody>
 </table>
