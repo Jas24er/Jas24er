@@ -164,10 +164,12 @@
     <rect class="box" x="40" y="22" width="180" height="114" rx="12"/>
     <rect class="tint" x="40" y="22" width="180" height="114" rx="12"/>
     <circle class="led" cx="203" cy="38" r="2.8"/>
-    <g class="icon db-icon" transform="translate(118 39)">
-      <ellipse cx="12" cy="4" rx="11" ry="4"/>
-      <path d="M1 4 v16 c0 2.2 4.9 4 11 4 s11 -1.8 11 -4 V4"/>
-      <path d="M1 12 c0 2.2 4.9 4 11 4 s11 -1.8 11 -4"/>
+    <g class="icon" transform="translate(118 39)">
+      <g class="db-icon">
+        <ellipse cx="12" cy="4" rx="11" ry="4"/>
+        <path d="M1 4 v16 c0 2.2 4.9 4 11 4 s11 -1.8 11 -4 V4"/>
+        <path d="M1 12 c0 2.2 4.9 4 11 4 s11 -1.8 11 -4"/>
+      </g>
     </g>
     <text class="label" x="130" y="92">Database</text>
     <text class="tech" x="130" y="114">PostgreSQL · SQL Server</text>
