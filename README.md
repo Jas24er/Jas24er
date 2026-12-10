@@ -76,41 +76,41 @@
 <table width="100%">
   <thead>
     <tr>
-      <th width="22%" align="left">Category</th>
+      <th width="18%" align="left">Category</th>
       <th width="35%" align="left">Stack</th>
-      <th width="43%" align="left">Technologies</th>
+      <th width="47%" align="left">Technologies</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td align="left"><strong>Languages</strong></td>
       <td align="left"><img src="https://skillicons.dev/icons?i=ts,js,java,py" height="38" alt="TypeScript, JavaScript, Java, Python"></td>
-      <td align="left">TypeScript · JavaScript · Java · Python</td>
+      <td align="left"><code>TypeScript</code> <code>JavaScript</code> <code>Java</code> <code>Python</code></td>
     </tr>
     <tr>
       <td align="left"><strong>Frontend</strong></td>
       <td align="left"><img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,html,css" height="38" alt="React, Next.js, Vite, Tailwind CSS, HTML, CSS"></td>
-      <td align="left">React · Next.js · Vite · Tailwind CSS · HTML · CSS</td>
+      <td align="left"><code>React</code> <code>Next.js</code> <code>Vite</code> <code>Tailwind CSS</code> <code>HTML</code> <code>CSS</code></td>
     </tr>
     <tr>
       <td align="left"><strong>Backend</strong></td>
       <td align="left"><img src="https://skillicons.dev/icons?i=nodejs,maven" height="38" alt="Node.js, Maven">&#8201; <img src="assets/icons/tomcat.svg" height="38" alt="Apache Tomcat">&#8201; <img src="assets/icons/jakartaee.svg" height="38" alt="Jakarta EE"></td>
-      <td align="left">Node.js · Maven · Apache Tomcat · Jakarta EE</td>
+      <td align="left"><code>Node.js</code> <code>Maven</code> <code>Apache Tomcat</code> <code>Jakarta EE</code></td>
     </tr>
     <tr>
       <td align="left"><strong>Database</strong></td>
       <td align="left"><img src="https://skillicons.dev/icons?i=postgres,prisma" height="38" alt="PostgreSQL, Prisma">&#8201; <img src="assets/icons/sqlserver.svg" height="38" alt="Microsoft SQL Server"></td>
-      <td align="left">PostgreSQL · Prisma · Microsoft SQL Server</td>
+      <td align="left"><code>PostgreSQL</code> <code>Prisma</code> <code>Microsoft SQL Server</code></td>
     </tr>
     <tr>
       <td align="left"><strong>DevOps &amp; cloud</strong></td>
       <td align="left"><img src="https://skillicons.dev/icons?i=githubactions,azure,vercel" height="38" alt="GitHub Actions, Azure, Vercel"></td>
-      <td align="left">GitHub Actions · Azure · Vercel</td>
+      <td align="left"><code>GitHub Actions</code> <code>Azure</code> <code>Vercel</code></td>
     </tr>
     <tr>
       <td align="left"><strong>Tools</strong></td>
       <td align="left"><img src="https://skillicons.dev/icons?i=git,github,vscode,vitest" height="38" alt="Git, GitHub, VS Code, Vitest"></td>
-      <td align="left">Git · GitHub · VS Code · Vitest</td>
+      <td align="left"><code>Git</code> <code>GitHub</code> <code>VS Code</code> <code>Vitest</code></td>
     </tr>
   </tbody>
 </table>
