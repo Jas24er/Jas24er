@@ -76,46 +76,41 @@
 <table width="100%">
   <thead>
     <tr>
-      <th width="50%" align="left">Core, Frontend &amp; Tools<img src="assets/spacer.svg" width="215" height="1" alt=""></th>
-      <th width="50%" align="left">Backend, Data &amp; Cloud<img src="assets/spacer.svg" width="215" height="1" alt=""></th>
+      <th width="22%" align="left">Category</th>
+      <th width="35%" align="left">Stack</th>
+      <th width="43%" align="left">Technologies</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td align="left">
-        <strong>Programming languages</strong><br>
-        <img src="https://skillicons.dev/icons?i=ts,js,java,py" height="38" alt="TypeScript, JavaScript, Java, Python"><br>
-        <sub>TypeScript · JavaScript · Java · Python</sub>
-      </td>
-      <td align="left">
-        <strong>Backend</strong><br>
-        <img src="https://skillicons.dev/icons?i=nodejs,maven" height="38" alt="Node.js, Maven">&#8201; <img src="assets/icons/tomcat.svg" height="38" alt="Apache Tomcat">&#8201; <img src="assets/icons/jakartaee.svg" height="38" alt="Jakarta EE"><br>
-        <sub>Node.js · Maven · Apache Tomcat · Jakarta EE</sub>
-      </td>
+      <td align="left"><strong>Languages</strong></td>
+      <td align="left"><img src="https://skillicons.dev/icons?i=ts,js,java,py" height="38" alt="TypeScript, JavaScript, Java, Python"></td>
+      <td align="left">TypeScript · JavaScript · Java · Python</td>
     </tr>
     <tr>
-      <td align="left">
-        <strong>Frontend</strong><br>
-        <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,html,css" height="38" alt="React, Next.js, Vite, Tailwind CSS, HTML, CSS"><br>
-        <sub>React · Next.js · Vite · Tailwind CSS · HTML · CSS</sub>
-      </td>
-      <td align="left">
-        <strong>Database</strong><br>
-        <img src="https://skillicons.dev/icons?i=postgres,prisma" height="38" alt="PostgreSQL, Prisma">&#8201; <img src="assets/icons/sqlserver.svg" height="38" alt="Microsoft SQL Server"><br>
-        <sub>PostgreSQL · Prisma · Microsoft SQL Server</sub>
-      </td>
+      <td align="left"><strong>Frontend</strong></td>
+      <td align="left"><img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,html,css" height="38" alt="React, Next.js, Vite, Tailwind CSS, HTML, CSS"></td>
+      <td align="left">React · Next.js · Vite · Tailwind CSS · HTML · CSS</td>
     </tr>
     <tr>
-      <td align="left">
-        <strong>Tools</strong><br>
-        <img src="https://skillicons.dev/icons?i=git,github,vscode,vitest" height="38" alt="Git, GitHub, VS Code, Vitest"><br>
-        <sub>Git · GitHub · VS Code · Vitest</sub>
-      </td>
-      <td align="left">
-        <strong>DevOps &amp; cloud</strong><br>
-        <img src="https://skillicons.dev/icons?i=githubactions,azure,vercel" height="38" alt="GitHub Actions, Azure, Vercel"><br>
-        <sub>GitHub Actions · Azure · Vercel</sub>
-      </td>
+      <td align="left"><strong>Backend</strong></td>
+      <td align="left"><img src="https://skillicons.dev/icons?i=nodejs,maven" height="38" alt="Node.js, Maven">&#8201; <img src="assets/icons/tomcat.svg" height="38" alt="Apache Tomcat">&#8201; <img src="assets/icons/jakartaee.svg" height="38" alt="Jakarta EE"></td>
+      <td align="left">Node.js · Maven · Apache Tomcat · Jakarta EE</td>
+    </tr>
+    <tr>
+      <td align="left"><strong>Database</strong></td>
+      <td align="left"><img src="https://skillicons.dev/icons?i=postgres,prisma" height="38" alt="PostgreSQL, Prisma">&#8201; <img src="assets/icons/sqlserver.svg" height="38" alt="Microsoft SQL Server"></td>
+      <td align="left">PostgreSQL · Prisma · Microsoft SQL Server</td>
+    </tr>
+    <tr>
+      <td align="left"><strong>DevOps &amp; cloud</strong></td>
+      <td align="left"><img src="https://skillicons.dev/icons?i=githubactions,azure,vercel" height="38" alt="GitHub Actions, Azure, Vercel"></td>
+      <td align="left">GitHub Actions · Azure · Vercel</td>
+    </tr>
+    <tr>
+      <td align="left"><strong>Tools</strong></td>
+      <td align="left"><img src="https://skillicons.dev/icons?i=git,github,vscode,vitest" height="38" alt="Git, GitHub, VS Code, Vitest"></td>
+      <td align="left">Git · GitHub · VS Code · Vitest</td>
     </tr>
   </tbody>
 </table>
