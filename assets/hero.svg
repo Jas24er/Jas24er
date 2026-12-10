@@ -46,6 +46,6 @@
   <text class="name enter late" x="440" y="114">Edgar Saldaña</text>
   <path class="brush" d="M330 136 q 27 -9 55 0 t 55 0 t 55 0 t 55 0"/>
   <text class="role r1" x="440" y="182">Software engineering student in Panamá</text>
-  <text class="role r2" x="440" y="182">Full-stack developer · TypeScript, React, Java</text>
+  <text class="role r2" x="440" y="182">Full-stack &amp; AI tooling · TypeScript, React, Java, Python</text>
   <text class="role r3" x="440" y="182">Building from the database up to the screen</text>
 </svg>
