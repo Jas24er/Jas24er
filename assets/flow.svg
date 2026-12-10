@@ -122,7 +122,7 @@
       95%, 100% { stroke-dashoffset: 0; opacity: 0; }
     }
 
-    /* Wire packets & arrowheads */
+    /* Wire packets and arrowheads */
     .pkt { opacity: 0; animation: travel 6s cubic-bezier(.45, 0, .55, 1) infinite; }
     .pkt2 { animation-delay: 2s; }
     @keyframes travel {
