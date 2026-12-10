@@ -37,9 +37,9 @@
 <table width="100%">
   <thead>
     <tr>
-      <th width="20%" align="left">Project</th>
-      <th width="48%" align="left">What it does</th>
-      <th width="32%" align="left">Stack</th>
+      <th width="18%" align="left">Project</th>
+      <th width="46%" align="left">What it does</th>
+      <th width="36%" align="left">Stack</th>
     </tr>
   </thead>
   <tbody>
@@ -76,8 +76,8 @@
 <table width="100%">
   <thead>
     <tr>
-      <th width="50%" align="left">Core, Frontend &amp; Tools</th>
-      <th width="50%" align="left">Backend, Data &amp; Cloud</th>
+      <th width="50%" align="left">Core, Frontend &amp; Tools<img src="assets/spacer.svg" width="215" height="1" alt=""></th>
+      <th width="50%" align="left">Backend, Data &amp; Cloud<img src="assets/spacer.svg" width="215" height="1" alt=""></th>
     </tr>
   </thead>
   <tbody>
