@@ -1,11 +1,58 @@
-<img src="assets/header.jpg" width="100%" alt="Edgar Saldaña, software engineering student in Panamá. I build web software from the database up to the screen, and I'm looking for my first internship. Beside it, Hokusai's print In the Mountains of Tōtōmi Province, showing sawyers cutting a giant log by hand.">
+<h1 align="center">Hey 👋 I'm Edgar Saldaña</h1>
 
-<img src="assets/work.jpg" width="100%" alt="Work. Plate I: stoNcksWeb, inventory for small shops with roles, a record of every stock movement and a dashboard that warns before something runs out (Java, SQL Server, React), paired with Hiroshige's Lumber Yard at Fukagawa. Plate II, in progress: Kiozci, live inventory for businesses with several stores, each with its own small online shop (TypeScript, React, PWA), paired with Hiroshige's Suruga Street.">
+<p align="center">
+  <img src="assets/banner.jpg" width="600" alt="Hokusai's woodblock print In the Mountains of Tōtōmi Province: sawyers cutting a giant log by hand, with Mount Fuji behind them.">
+  <br>
+  <sub>Katsushika Hokusai, <i>In the Mountains of Tōtōmi Province</i>, c. 1830–33 · public domain, The Metropolitan Museum of Art</sub>
+</p>
 
-<p align="center">Plate I source code: <a href="https://github.com/Jas24er/Lp2-final-project">stoNcksWeb</a> · Plate II is private while in progress</p>
+## 🧑‍💻 About me
 
-<img src="assets/tools.png" width="100%" alt="Tools I use: TypeScript, React, Node.js, Java, SQL Server, Tailwind, Vite, Maven, Vitest, GitHub Actions.">
+- 🎓 Software engineering student in Panamá
+- 🛠️ I build web software end to end, from the database up to the screen
+- 🌱 Looking for my first internship
+- 💬 Spanish (native) · English
 
-<img src="assets/end.png" width="100%" alt="Write to me at edgarjaser1790@gmail.com. Prints by Katsushika Hokusai and Utagawa Hiroshige, public domain, The Metropolitan Museum of Art (Open Access).">
+## 📦 Projects
 
-<p align="center"><a href="mailto:edgarjaser1790@gmail.com">edgarjaser1790@gmail.com</a></p>
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| [**stoNcksWeb**](https://github.com/Jas24er/Lp2-final-project) | Inventory for small shops: user roles, every stock movement on record, low-stock alerts on a dashboard | Java · Jakarta EE · SQL Server · React |
+| **Kiozci** <sub>private · in progress</sub> | Live inventory for businesses with several stores, each with its own online shop | TypeScript · React · PWA |
+
+## 📊 Languages I use most
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Jas24er&layout=compact&theme=github_dark&hide_border=true&bg_color=00000000&langs_count=6">
+  <img alt="Most used languages across Edgar's public repositories" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Jas24er&layout=compact&theme=default&hide_border=true&bg_color=00000000&langs_count=6">
+</picture>
+
+## 🛠️ Languages & tools
+
+**Programming languages**<br>
+<img src="https://skillicons.dev/icons?i=ts,js,java" height="40" alt="TypeScript, JavaScript, Java"><br>
+<sub>TypeScript · JavaScript · Java</sub>
+
+**Frontend**<br>
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css" height="40" alt="React, Vite, Tailwind CSS, HTML, CSS"><br>
+<sub>React · Vite · Tailwind CSS · HTML · CSS</sub>
+
+**Backend**<br>
+<img src="https://skillicons.dev/icons?i=nodejs,maven" height="40" alt="Node.js, Maven"><br>
+<sub>Node.js · Maven · Apache Tomcat · Jakarta EE</sub>
+
+**Database**<br>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="40" alt="Microsoft SQL Server"><br>
+<sub>Microsoft SQL Server</sub>
+
+**DevOps & cloud**<br>
+<img src="https://skillicons.dev/icons?i=githubactions,azure,vercel" height="40" alt="GitHub Actions, Azure, Vercel"><br>
+<sub>GitHub Actions · Azure · Vercel</sub>
+
+**Tools**<br>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vitest" height="40" alt="Git, GitHub, VS Code, Vitest"><br>
+<sub>Git · GitHub · VS Code · Vitest</sub>
+
+## 📫 Connect with me
+
+✉️ [edgarjaser1790@gmail.com](mailto:edgarjaser1790@gmail.com)
