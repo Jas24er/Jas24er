@@ -8,27 +8,117 @@
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-| About me | Most used languages |
-| :--- | :---: |
-| <ul><li>Software engineering student at <strong>UTP</strong> in <strong>Panamá</strong></li><li>I build web software end to end — from database schema and APIs to responsive interfaces</li><li>Focused on <strong>full-stack apps</strong> and <strong>AI coding tooling</strong></li><li>Spanish (native) · English</li></ul> | <img alt="Most used languages across Edgar's public repositories" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Jas24er&layout=compact&hide_border=true&hide_title=true&bg_color=00000000&text_color=7d8590&langs_count=6"> |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="60%" align="left">About me</th>
+      <th width="40%" align="center">Most used languages</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left">
+        <ul>
+          <li>Software engineering student at <strong>UTP</strong> in <strong>Panamá</strong></li>
+          <li>I build web software end to end — from database schema and APIs to responsive interfaces</li>
+          <li>Focused on <strong>full-stack apps</strong> and <strong>AI coding tooling</strong></li>
+          <li>Spanish (native) · English</li>
+        </ul>
+      </td>
+      <td align="center">
+        <img width="300" alt="Most used languages across Edgar's public repositories" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Jas24er&layout=compact&hide_border=true&hide_title=true&bg_color=00000000&text_color=8b949e&langs_count=6">
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ## Featured projects
 
-| Project | What it does | Stack |
-| :--- | :--- | :--- |
-| [**MetaSkill**](https://github.com/Jas24er/MetaSkill) <sub>early demo</sub> | Verifiable execution contracts, step checks, and evidence reports for AI coding agents | `TypeScript` `Node.js` `Zod` `Vitest` |
-| [**VisionBites**](https://github.com/Idelgado1006/VisionBites) <sub>hackathon</sub> | AI meal planning and linear inventory optimization for Panamanian kitchens with Gemma 4 | `Python` `Streamlit` `Gemma 4` `PuLP` |
-| [**stoNcksWeb**](https://github.com/Jas24er/Lp2-final-project) | Role-based inventory for small shops with stock movement logs and low-stock alerts | `Java` `Jakarta EE` `SQL Server` `React` |
-| **ScholarFlow** <sub>private</sub> | Academic portal for UTP students: courses, attendance, GPA, community & marketplace | `Next.js` `TypeScript` `PostgreSQL` `Prisma` |
-| **Kiozci** <sub>private · in progress</sub> | Multi-store live inventory synced with per-store online storefronts | `TypeScript` `React` `PWA` |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="20%" align="left">Project</th>
+      <th width="48%" align="left">What it does</th>
+      <th width="32%" align="left">Stack</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left"><a href="https://github.com/Jas24er/MetaSkill"><strong>MetaSkill</strong></a><br><sub>early demo</sub></td>
+      <td align="left">Verifiable execution contracts, step checks, and evidence reports for AI coding agents</td>
+      <td align="left"><code>TypeScript</code> <code>Node.js</code> <code>Zod</code> <code>Vitest</code></td>
+    </tr>
+    <tr>
+      <td align="left"><a href="https://github.com/Idelgado1006/VisionBites"><strong>VisionBites</strong></a><br><sub>hackathon</sub></td>
+      <td align="left">AI meal planning and linear inventory optimization for Panamanian kitchens with Gemma 4</td>
+      <td align="left"><code>Python</code> <code>Streamlit</code> <code>Gemma 4</code> <code>PuLP</code></td>
+    </tr>
+    <tr>
+      <td align="left"><a href="https://github.com/Jas24er/Lp2-final-project"><strong>stoNcksWeb</strong></a><br><sub>public</sub></td>
+      <td align="left">Role-based inventory for small shops with stock movement logs and low-stock alerts</td>
+      <td align="left"><code>Java</code> <code>Jakarta EE</code> <code>SQL Server</code> <code>React</code></td>
+    </tr>
+    <tr>
+      <td align="left"><strong>ScholarFlow</strong><br><sub>private</sub></td>
+      <td align="left">Academic portal for UTP students: courses, attendance, GPA, community &amp; marketplace</td>
+      <td align="left"><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Prisma</code></td>
+    </tr>
+    <tr>
+      <td align="left"><strong>Kiozci</strong><br><sub>private · in progress</sub></td>
+      <td align="left">Multi-store live inventory synced with per-store online storefronts</td>
+      <td align="left"><code>TypeScript</code> <code>React</code> <code>PWA</code></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Languages & tools
 
-| Core, Frontend & Tools | Backend, Data & Cloud |
-| :--- | :--- |
-| **Programming languages**<br><img src="https://skillicons.dev/icons?i=ts,js,java,py" height="38" alt="TypeScript, JavaScript, Java, Python"><br><sub>TypeScript · JavaScript · Java · Python</sub> | **Backend**<br><img src="https://skillicons.dev/icons?i=nodejs,maven" height="38" alt="Node.js, Maven"> <img src="assets/icons/tomcat.svg" height="38" alt="Apache Tomcat"> <img src="assets/icons/jakartaee.svg" height="38" alt="Jakarta EE"><br><sub>Node.js · Maven · Apache Tomcat · Jakarta EE</sub> |
-| **Frontend**<br><img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,html,css" height="38" alt="React, Next.js, Vite, Tailwind CSS, HTML, CSS"><br><sub>React · Next.js · Vite · Tailwind CSS · HTML · CSS</sub> | **Database**<br><img src="https://skillicons.dev/icons?i=postgres,prisma" height="38" alt="PostgreSQL, Prisma"> <img src="assets/icons/sqlserver.svg" height="38" alt="Microsoft SQL Server"><br><sub>PostgreSQL · Prisma · Microsoft SQL Server</sub> |
-| **Tools**<br><img src="https://skillicons.dev/icons?i=git,github,vscode,vitest" height="38" alt="Git, GitHub, VS Code, Vitest"><br><sub>Git · GitHub · VS Code · Vitest</sub> | **DevOps & cloud**<br><img src="https://skillicons.dev/icons?i=githubactions,azure,vercel" height="38" alt="GitHub Actions, Azure, Vercel"><br><sub>GitHub Actions · Azure · Vercel</sub> |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="50%" align="left">Core, Frontend &amp; Tools</th>
+      <th width="50%" align="left">Backend, Data &amp; Cloud</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left">
+        <strong>Programming languages</strong><br>
+        <img src="https://skillicons.dev/icons?i=ts,js,java,py" height="38" alt="TypeScript, JavaScript, Java, Python"><br>
+        <sub>TypeScript · JavaScript · Java · Python</sub>
+      </td>
+      <td align="left">
+        <strong>Backend</strong><br>
+        <img src="https://skillicons.dev/icons?i=nodejs,maven" height="38" alt="Node.js, Maven">&#8201; <img src="assets/icons/tomcat.svg" height="38" alt="Apache Tomcat">&#8201; <img src="assets/icons/jakartaee.svg" height="38" alt="Jakarta EE"><br>
+        <sub>Node.js · Maven · Apache Tomcat · Jakarta EE</sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="left">
+        <strong>Frontend</strong><br>
+        <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,html,css" height="38" alt="React, Next.js, Vite, Tailwind CSS, HTML, CSS"><br>
+        <sub>React · Next.js · Vite · Tailwind CSS · HTML · CSS</sub>
+      </td>
+      <td align="left">
+        <strong>Database</strong><br>
+        <img src="https://skillicons.dev/icons?i=postgres,prisma" height="38" alt="PostgreSQL, Prisma">&#8201; <img src="assets/icons/sqlserver.svg" height="38" alt="Microsoft SQL Server"><br>
+        <sub>PostgreSQL · Prisma · Microsoft SQL Server</sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="left">
+        <strong>Tools</strong><br>
+        <img src="https://skillicons.dev/icons?i=git,github,vscode,vitest" height="38" alt="Git, GitHub, VS Code, Vitest"><br>
+        <sub>Git · GitHub · VS Code · Vitest</sub>
+      </td>
+      <td align="left">
+        <strong>DevOps &amp; cloud</strong><br>
+        <img src="https://skillicons.dev/icons?i=githubactions,azure,vercel" height="38" alt="GitHub Actions, Azure, Vercel"><br>
+        <sub>GitHub Actions · Azure · Vercel</sub>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
