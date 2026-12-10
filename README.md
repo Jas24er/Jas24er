@@ -76,9 +76,9 @@
 <table width="100%">
   <thead>
     <tr>
-      <th width="18%" align="left">Category</th>
+      <th width="23%" align="left">Category</th>
       <th width="35%" align="left">Stack</th>
-      <th width="47%" align="left">Technologies</th>
+      <th width="42%" align="left">Technologies</th>
     </tr>
   </thead>
   <tbody>
