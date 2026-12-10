@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e1b4b,100:4338ca&height=210&section=header&text=Edgar%20Salda%C3%B1a&fontSize=52&fontColor=f8fafc&fontAlignY=38&desc=Software%20Engineering%20Student%20%C2%B7%20Full-Stack%20%26%20AI%20Tooling&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
+<img src="./assets/header.svg" width="100%" alt="Edgar Saldaña — Software Engineering Student & Full-Stack Developer" />
 
 <!-- Dynamic Typing Subtitle -->
 <a href="https://github.com/Jas24er">
@@ -107,5 +107,5 @@ const edgar = {
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e1b4b,100:4338ca&height=100&section=footer" width="100%" />
+  <img src="./assets/footer.svg" width="100%" alt="" />
 </div>
