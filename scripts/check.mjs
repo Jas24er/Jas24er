@@ -43,6 +43,8 @@ if (existsSync("README.md")) {
   for (const needed of ["https://github.com/Jas24er/Lp2-final-project", "mailto:edgarjaser1790@gmail.com"]) {
     if (!readme.includes(needed)) failures.push(`README is missing ${needed}`);
   }
+  // work.jpg holds both plates; linking the image would send Kiozci clicks to stoNcksWeb.
+  if (/<a\b[^>]*>\s*<img[^>]*assets\/work\.jpg/.test(readme)) failures.push("README links the whole work.jpg (Kiozci would open stoNcksWeb)");
   for (const banned of ["MetaSkill", "Nova"]) {
     if (readme.includes(banned)) failures.push(`README mentions ${banned}`);
   }
