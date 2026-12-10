@@ -1,89 +1,121 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="208" viewBox="0 0 880 208" role="img" aria-labelledby="title desc">
-  <title id="title">Hey, I'm Edgar Saldaña</title>
-  <desc id="desc">Software engineering student and full-stack developer in Panamá, building from the database up to the screen.</desc>
-  <!--
-    UI/UX motion choreography:
-      1. Staggered spring entrance (cubic-bezier(.22,1,.36,1))
-      2. Tactile waving hand micro-animation
-      3. Gradient calligraphic brush draw + periodic specular sheen
-      4. Seamless overlapping role crossfade synced with progress dots
-      5. Full dark/light + prefers-reduced-motion support
-  -->
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="236" viewBox="0 0 880 236" role="img" aria-labelledby="title desc">
+  <title id="title">Hey, I'm Edgar Saldaña — Software Engineering &amp; AI Tooling</title>
+  <desc id="desc">Asymmetric modern Japanese editorial hero with animated greeting, vermilion hanko stamp, cycling roles, and ukiyo-e style wave and mountain vector artwork.</desc>
+
   <defs>
-    <radialGradient id="ambientIndigo" cx="50%" cy="46%" r="44%">
-      <stop offset="0%" stop-color="#3b6a92" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#3b6a92" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="ambientVermilion" cx="50%" cy="58%" r="32%">
-      <stop offset="0%" stop-color="#c8452c" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#c8452c" stop-opacity="0"/>
-    </radialGradient>
+    <!-- Archival paper (light) & night indigo (dark) artwork backgrounds -->
+    <linearGradient id="artLight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f7f3ea"/>
+      <stop offset="100%" stop-color="#ebe3d2"/>
+    </linearGradient>
+    <linearGradient id="artDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#131a24"/>
+      <stop offset="100%" stop-color="#1a2434"/>
+    </linearGradient>
+    <linearGradient id="sunGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e46649"/>
+      <stop offset="100%" stop-color="#c8452c"/>
+    </linearGradient>
+    <linearGradient id="fujiGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4e82ad"/>
+      <stop offset="100%" stop-color="#2c4f6e"/>
+    </linearGradient>
     <linearGradient id="brushGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#c8452c"/>
-      <stop offset="50%" stop-color="#e46649"/>
+      <stop offset="55%" stop-color="#e46649"/>
       <stop offset="100%" stop-color="#c8452c"/>
     </linearGradient>
     <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#ffd8cc" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#ffd8cc" stop-opacity="0.8"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
+    <clipPath id="artClip">
+      <rect x="514" y="18" width="338" height="200" rx="14"/>
+    </clipPath>
   </defs>
 
   <style>
-    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
-    .hey   { font-size: 20px; fill: #59636e; }
-    .hand  { font-size: 20px; text-anchor: middle; transform-box: fill-box; transform-origin: 72% 78%; }
-    .name  { font-size: 56px; font-weight: 600; letter-spacing: -1.5px; fill: #1f2328; text-anchor: middle; }
-    .role  { font-size: 19px; fill: #59636e; text-anchor: middle; }
-    .brush-halo { fill: none; stroke: #c8452c; stroke-width: 10; stroke-linecap: round; opacity: 0.14; }
-    .brush { fill: none; stroke: url(#brushGrad); stroke-width: 4; stroke-linecap: round; }
-    .brush-sheen { fill: none; stroke: url(#sheenGrad); stroke-width: 3.5; stroke-linecap: round; }
-    .dot   { fill: #d1d9e0; transform-box: fill-box; transform-origin: center; }
-    .ambient { opacity: 0.65; animation: breathe 9s ease-in-out infinite; }
+    .sans  { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .serif { font-family: Georgia, "Times New Roman", serif; }
+
+    .hey   { font-size: 18px; fill: #59636e; }
+    .hand  { font-size: 18px; text-anchor: middle; transform-box: fill-box; transform-origin: 72% 78%; }
+    .name  { font-size: 48px; font-weight: 400; letter-spacing: -0.6px; fill: #1f2328; }
+    .role  { font-size: 16.5px; fill: #59636e; }
+    .meta  { font-size: 10px; font-weight: 600; letter-spacing: 1.8px; fill: #7a6f62; }
+    .art-meta { font-size: 9px; font-weight: 600; letter-spacing: 1.8px; fill: #7a6f62; }
+
+    .art-bg    { fill: url(#artLight); }
+    .art-frame { fill: none; stroke: #d8d1c3; stroke-width: 1.5; }
+    .snow      { fill: #faf7f0; opacity: 0.92; }
+    .wave-back { fill: #3b6a92; opacity: 0.35; }
+    .wave-mid  { fill: #3b6a92; opacity: 0.65; }
+    .wave-fore { fill: #294d6b; opacity: 0.95; }
+    .crest     { fill: none; stroke: #faf7f0; stroke-width: 1.8; stroke-linecap: round; opacity: 0.72; }
+
+    .brush-halo  { fill: none; stroke: #c8452c; stroke-width: 9; stroke-linecap: round; opacity: 0.14; }
+    .brush       { fill: none; stroke: url(#brushGrad); stroke-width: 3.5; stroke-linecap: round; }
+    .brush-sheen { fill: none; stroke: url(#sheenGrad); stroke-width: 3; stroke-linecap: round; }
+    .dot         { fill: #d1d9e0; transform-box: fill-box; transform-origin: center; }
+
+    .hanko-bg   { fill: #c8452c; }
+    .hanko-ink  { fill: none; stroke: #faf7f0; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
     @media (prefers-color-scheme: dark) {
       .hey, .role { fill: #9198a1; }
-      .name { fill: #e6edf3; }
-      .dot  { fill: #3d444d; }
-      .ambient { opacity: 0.9; }
+      .name       { fill: #e6edf3; }
+      .meta, .art-meta { fill: #7d8590; }
+      .art-bg     { fill: url(#artDark); }
+      .art-frame  { stroke: #2f3742; }
+      .snow       { fill: #e6edf3; opacity: 0.88; }
+      .wave-back  { fill: #4e82ad; opacity: 0.25; }
+      .wave-mid   { fill: #3b6a92; opacity: 0.55; }
+      .wave-fore  { fill: #24435e; opacity: 0.95; }
+      .crest      { stroke: #9cc4e4; opacity: 0.55; }
+      .dot        { fill: #3d444d; }
     }
 
-    @keyframes breathe {
-      0%, 100% { opacity: 0.55; }
-      50%      { opacity: 1; }
-    }
-
-    .enter { opacity: 0; animation: enter 750ms cubic-bezier(.22, 1, .36, 1) forwards; }
-    .enter.d1 { animation-delay: 120ms; }
-    .enter.d2 { animation-delay: 260ms; }
+    /* Staggered entrance */
+    .enter    { opacity: 0; animation: enter 750ms cubic-bezier(.22, 1, .36, 1) forwards; }
+    .enter.d1 { animation-delay: 110ms; }
+    .enter.d2 { animation-delay: 240ms; }
     @keyframes enter {
-      from { opacity: 0; transform: translateY(12px); }
+      from { opacity: 0; transform: translateY(10px); }
       to   { opacity: 1; transform: translateY(0); }
     }
 
+    /* Waving hand */
     .hand { animation: wave 7s ease-in-out 450ms infinite; }
     @keyframes wave {
-      0%   { transform: rotate(0deg); }
-      4%   { transform: rotate(16deg); }
-      8%   { transform: rotate(-10deg); }
-      12%  { transform: rotate(14deg); }
-      16%  { transform: rotate(-5deg); }
+      0%        { transform: rotate(0deg); }
+      4%        { transform: rotate(16deg); }
+      8%        { transform: rotate(-10deg); }
+      12%       { transform: rotate(14deg); }
+      16%       { transform: rotate(-5deg); }
       20%, 100% { transform: rotate(0deg); }
     }
 
+    /* Hanko seal stamp micro-settle */
+    .hanko { opacity: 0; transform-box: fill-box; transform-origin: center; animation: stamp 600ms cubic-bezier(.22, 1, .36, 1) 420ms forwards; }
+    @keyframes stamp {
+      from { opacity: 0; transform: scale(1.22) rotate(-7deg); }
+      to   { opacity: 1; transform: scale(1) rotate(-3deg); }
+    }
+
+    /* Brush draw + periodic sheen */
     .brush-halo, .brush {
       stroke-dasharray: 240;
       stroke-dashoffset: 240;
-      animation: draw 1000ms cubic-bezier(.22, 1, .36, 1) 420ms forwards;
+      animation: draw 950ms cubic-bezier(.22, 1, .36, 1) 360ms forwards;
     }
     @keyframes draw { to { stroke-dashoffset: 0; } }
 
     .brush-sheen {
-      stroke-dasharray: 46 210;
+      stroke-dasharray: 44 210;
       stroke-dashoffset: 50;
       opacity: 0;
-      animation: sheen 7s ease-in-out 1800ms infinite;
+      animation: sheen 7s ease-in-out 1600ms infinite;
     }
     @keyframes sheen {
       0%        { stroke-dashoffset: 50; opacity: 0; }
@@ -92,14 +124,15 @@
       26%, 100% { stroke-dashoffset: -210; opacity: 0; }
     }
 
+    /* Role crossfade synced to dots */
     .role { opacity: 0; animation: cycle 12s cubic-bezier(.22, 1, .36, 1) infinite; }
     .r1 { animation-delay: 0s; }
     .r2 { animation-delay: 4s; }
     .r3 { animation-delay: 8s; }
     @keyframes cycle {
-      0%        { opacity: 0; transform: translateY(7px); }
+      0%        { opacity: 0; transform: translateY(6px); }
       5%, 29%   { opacity: 1; transform: translateY(0); }
-      35%, 100% { opacity: 0; transform: translateY(-7px); }
+      35%, 100% { opacity: 0; transform: translateY(-6px); }
     }
 
     .dot { animation: dotActive 12s ease-in-out infinite; }
@@ -115,41 +148,107 @@
       .dot { --dot-idle: #3d444d; }
     }
 
+    /* Ukiyo-e artwork living motion */
+    .sun { transform-box: fill-box; transform-origin: center; animation: sunBreathe 8s ease-in-out infinite; }
+    @keyframes sunBreathe {
+      0%, 100% { transform: scale(1); }
+      50%      { transform: scale(1.05); }
+    }
+    .w1 { animation: swellA 11s ease-in-out infinite; }
+    .w2 { animation: swellB 8.5s ease-in-out infinite; }
+    .w3 { animation: swellC 13s ease-in-out infinite; }
+    @keyframes swellA {
+      0%, 100% { transform: translate(0px, 0px); }
+      50%      { transform: translate(-10px, 2px); }
+    }
+    @keyframes swellB {
+      0%, 100% { transform: translate(-8px, 1.5px); }
+      50%      { transform: translate(8px, -2px); }
+    }
+    @keyframes swellC {
+      0%, 100% { transform: translate(6px, -1px); }
+      50%      { transform: translate(-10px, 2px); }
+    }
+
     @media (prefers-reduced-motion: reduce) {
-      .ambient, .enter, .hand, .brush-halo, .brush, .brush-sheen, .role, .dot {
+      .enter, .hand, .hanko, .brush-halo, .brush, .brush-sheen, .role, .dot, .sun, .w1, .w2, .w3 {
         animation: none;
         opacity: 1;
         transform: none;
         stroke-dashoffset: 0;
       }
+      .hanko { transform: rotate(-3deg); }
       .brush-sheen { opacity: 0; }
       .r2, .r3 { opacity: 0; }
       .p1 { fill: #c8452c; transform: scale(1.3); }
     }
   </style>
 
-  <ellipse class="ambient" cx="440" cy="96" rx="340" ry="88" fill="url(#ambientIndigo)"/>
-  <ellipse class="ambient" cx="440" cy="118" rx="210" ry="52" fill="url(#ambientVermilion)"/>
-
+  <!-- Left Editorial Column -->
   <g class="enter">
-    <text class="hey" x="418" y="46" text-anchor="end">Hey</text>
-    <text class="hand" x="438" y="46">👋</text>
-    <text class="hey" x="458" y="46" text-anchor="start">I'm</text>
+    <text class="sans hey" x="28" y="48">Hey</text>
+    <text class="hand" x="76" y="48">👋</text>
+    <text class="sans hey" x="96" y="48">I'm</text>
   </g>
 
-  <text class="name enter d1" x="440" y="108">Edgar Saldaña</text>
+  <text class="serif name enter d1" x="26" y="106">Edgar Saldaña</text>
 
-  <path class="brush-halo" d="M330 130 q 27 -9 55 0 t 55 0 t 55 0 t 55 0"/>
-  <path class="brush" d="M330 130 q 27 -9 55 0 t 55 0 t 55 0 t 55 0"/>
-  <path class="brush-sheen" d="M330 130 q 27 -9 55 0 t 55 0 t 55 0 t 55 0"/>
+  <!-- Vermilion hanko seal -->
+  <g class="hanko">
+    <rect class="hanko-bg" x="358" y="72" width="28" height="28" rx="4"/>
+    <path class="hanko-ink" d="M366 80 H377 M366 86 H374 M366 92 H377 M366 80 V92"/>
+    <circle cx="379" cy="86" r="1.4" fill="#faf7f0"/>
+  </g>
+
+  <path class="brush-halo" d="M28 124 q 28 -8 56 0 t 56 0 t 56 0 t 56 0"/>
+  <path class="brush" d="M28 124 q 28 -8 56 0 t 56 0 t 56 0 t 56 0"/>
+  <path class="brush-sheen" d="M28 124 q 28 -8 56 0 t 56 0 t 56 0 t 56 0"/>
 
   <g class="enter d2">
-    <text class="role r1" x="440" y="172">Software engineering student in Panamá</text>
-    <text class="role r2" x="440" y="172">Full-stack &amp; AI tooling · TypeScript, React, Java, Python</text>
-    <text class="role r3" x="440" y="172">Building from the database up to the screen</text>
+    <text class="sans role r1" x="28" y="166">Software engineering student in Panamá</text>
+    <text class="sans role r2" x="28" y="166">Full-stack &amp; AI tooling · TypeScript, React, Java, Python</text>
+    <text class="sans role r3" x="28" y="166">Building from the database up to the screen</text>
 
-    <circle class="dot p1" cx="426" cy="194" r="2.5"/>
-    <circle class="dot p2" cx="440" cy="194" r="2.5"/>
-    <circle class="dot p3" cx="454" cy="194" r="2.5"/>
+    <circle class="dot p1" cx="31" cy="192" r="2.6"/>
+    <circle class="dot p2" cx="45" cy="192" r="2.6"/>
+    <circle class="dot p3" cx="59" cy="192" r="2.6"/>
+    <text class="sans meta" x="76" y="195">PANAMÁ · FULL-STACK &amp; AI TOOLING</text>
   </g>
+
+  <!-- Right Ukiyo-e Vector Illustration -->
+  <g clip-path="url(#artClip)">
+    <rect class="art-bg" x="514" y="18" width="338" height="200"/>
+
+    <!-- Vermilion Sun -->
+    <circle class="sun" cx="766" cy="74" r="26" fill="url(#sunGrad)"/>
+    <circle cx="766" cy="74" r="35" fill="#c8452c" opacity="0.10"/>
+
+    <!-- Distant Mount Fuji -->
+    <path fill="url(#fujiGrad)" d="M558 178 Q628 134 656 88 Q664 82 672 86 Q680 82 688 88 Q716 134 786 178 Z"/>
+    <path class="snow" d="M656 88 Q664 82 672 86 Q680 82 688 88 L704 114 L692 108 L683 118 L672 107 L661 118 L651 108 L640 114 Z"/>
+
+    <!-- Layer 1: Back swell -->
+    <g class="w1">
+      <path class="wave-back" d="M490 154 q 34 -18 68 0 t 68 0 t 68 0 t 68 0 t 68 0 t 68 0 V230 H490 Z"/>
+    </g>
+
+    <!-- Layer 2: Mid wave + breaking crest -->
+    <g class="w2">
+      <path class="wave-mid" d="M486 168 q 28 -22 56 -2 t 56 2 q 28 -22 56 -2 t 56 2 q 28 -22 56 -2 t 56 2 t 56 0 V230 H486 Z"/>
+      <path class="crest" d="M510 158 q 22 -14 44 1"/>
+      <path class="crest" d="M622 158 q 22 -14 44 1"/>
+      <path class="crest" d="M734 158 q 22 -14 44 1"/>
+    </g>
+
+    <!-- Layer 3: Foreground indigo swell -->
+    <g class="w3">
+      <path class="wave-fore" d="M492 184 q 36 -16 72 2 t 72 -2 q 36 -16 72 2 t 72 -2 t 72 2 V230 H492 Z"/>
+      <path class="crest" d="M524 176 q 26 -10 52 2"/>
+      <path class="crest" d="M668 176 q 26 -10 52 2"/>
+    </g>
+
+    <text class="sans art-meta" x="532" y="40">PLATE 00 · WAVE &amp; RIDGE</text>
+  </g>
+
+  <rect class="art-frame" x="514" y="18" width="338" height="200" rx="14"/>
 </svg>

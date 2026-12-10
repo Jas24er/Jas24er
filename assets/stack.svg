@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="278" viewBox="0 0 880 278" role="img" aria-labelledby="title desc">
+  <title id="title">Languages and tools</title>
+  <desc id="desc">Clean editorial breakdown of languages, frontend, backend, database, DevOps and cloud, and developer tools.</desc>
+  <defs>
+    <linearGradient id="bgLight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8f6f1"/>
+      <stop offset="100%" stop-color="#f2eee4"/>
+    </linearGradient>
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#19202a"/>
+      <stop offset="100%" stop-color="#141921"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans  { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .serif { font-family: Georgia, "Times New Roman", serif; }
+    .card  { fill: url(#bgLight); stroke: #d8d1c3; stroke-width: 1.2; }
+    .grid  { stroke: #e0d9ca; stroke-width: 1; }
+    .cat   { font-size: 16px; fill: #1f2328; }
+    .kicker { font-size: 9.5px; font-weight: 700; letter-spacing: 1.5px; fill: #7a6f62; text-anchor: end; }
+    .pill-bg { fill: #efeae0; stroke: #dcd4c4; stroke-width: 1; }
+    .pill-tx { font-size: 11.5px; font-weight: 500; fill: #3b424c; text-anchor: middle; }
+    .dot-v { fill: #c8452c; }
+    .dot-i { fill: #3b6a92; }
+
+    @media (prefers-color-scheme: dark) {
+      .card    { fill: url(#bgDark); stroke: #2f3742; }
+      .grid    { stroke: #262e38; }
+      .cat     { fill: #e6edf3; }
+      .kicker  { fill: #7d8590; }
+      .pill-bg { fill: #1c232e; stroke: #303947; }
+      .pill-tx { fill: #c9d1d9; }
+      .dot-i   { fill: #5d94c2; }
+    }
+  </style>
+
+  <rect class="card" x="0.6" y="0.6" width="878.8" height="276.8" rx="14"/>
+  <!-- Hairline 2x3 gallery dividers -->
+  <line class="grid" x1="440" y1="18" x2="440" y2="260"/>
+  <line class="grid" x1="24" y1="96" x2="856" y2="96"/>
+  <line class="grid" x1="24" y1="186" x2="856" y2="186"/>
+
+  <!-- Row 1 Left: Languages -->
+  <circle class="dot-v" cx="29" cy="34" r="3"/>
+  <text class="serif cat" x="40" y="39">Languages</text>
+  <text class="sans kicker" x="416" y="38">01</text>
+  <rect class="pill-bg" x="24" y="52" width="84" height="24" rx="6"/><text class="sans pill-tx" x="66" y="68">TypeScript</text>
+  <rect class="pill-bg" x="116" y="52" width="82" height="24" rx="6"/><text class="sans pill-tx" x="157" y="68">JavaScript</text>
+  <rect class="pill-bg" x="206" y="52" width="52" height="24" rx="6"/><text class="sans pill-tx" x="232" y="68">Java</text>
+  <rect class="pill-bg" x="266" y="52" width="64" height="24" rx="6"/><text class="sans pill-tx" x="298" y="68">Python</text>
+
+  <!-- Row 1 Right: Backend -->
+  <circle class="dot-i" cx="469" cy="34" r="3"/>
+  <text class="serif cat" x="480" y="39">Backend</text>
+  <text class="sans kicker" x="854" y="38">02</text>
+  <rect class="pill-bg" x="464" y="52" width="70" height="24" rx="6"/><text class="sans pill-tx" x="499" y="68">Node.js</text>
+  <rect class="pill-bg" x="542" y="52" width="62" height="24" rx="6"/><text class="sans pill-tx" x="573" y="68">Maven</text>
+  <rect class="pill-bg" x="612" y="52" width="110" height="24" rx="6"/><text class="sans pill-tx" x="667" y="68">Apache Tomcat</text>
+  <rect class="pill-bg" x="730" y="52" width="86" height="24" rx="6"/><text class="sans pill-tx" x="773" y="68">Jakarta EE</text>
+
+  <!-- Row 2 Left: Frontend -->
+  <circle class="dot-i" cx="29" cy="124" r="3"/>
+  <text class="serif cat" x="40" y="129">Frontend</text>
+  <text class="sans kicker" x="416" y="128">03</text>
+  <rect class="pill-bg" x="24" y="142" width="56" height="24" rx="6"/><text class="sans pill-tx" x="52" y="158">React</text>
+  <rect class="pill-bg" x="87" y="142" width="64" height="24" rx="6"/><text class="sans pill-tx" x="119" y="158">Next.js</text>
+  <rect class="pill-bg" x="158" y="142" width="46" height="24" rx="6"/><text class="sans pill-tx" x="181" y="158">Vite</text>
+  <rect class="pill-bg" x="211" y="142" width="92" height="24" rx="6"/><text class="sans pill-tx" x="257" y="158">Tailwind CSS</text>
+  <rect class="pill-bg" x="310" y="142" width="52" height="24" rx="6"/><text class="sans pill-tx" x="336" y="158">HTML</text>
+  <rect class="pill-bg" x="369" y="142" width="46" height="24" rx="6"/><text class="sans pill-tx" x="392" y="158">CSS</text>
+
+  <!-- Row 2 Right: Database -->
+  <circle class="dot-v" cx="469" cy="124" r="3"/>
+  <text class="serif cat" x="480" y="129">Database</text>
+  <text class="sans kicker" x="854" y="128">04</text>
+  <rect class="pill-bg" x="464" y="142" width="90" height="24" rx="6"/><text class="sans pill-tx" x="509" y="158">PostgreSQL</text>
+  <rect class="pill-bg" x="562" y="142" width="62" height="24" rx="6"/><text class="sans pill-tx" x="593" y="158">Prisma</text>
+  <rect class="pill-bg" x="632" y="142" width="144" height="24" rx="6"/><text class="sans pill-tx" x="704" y="158">Microsoft SQL Server</text>
+
+  <!-- Row 3 Left: Tools -->
+  <circle class="dot-i" cx="29" cy="214" r="3"/>
+  <text class="serif cat" x="40" y="219">Tools</text>
+  <text class="sans kicker" x="416" y="218">05</text>
+  <rect class="pill-bg" x="24" y="232" width="44" height="24" rx="6"/><text class="sans pill-tx" x="46" y="248">Git</text>
+  <rect class="pill-bg" x="76" y="232" width="64" height="24" rx="6"/><text class="sans pill-tx" x="108" y="248">GitHub</text>
+  <rect class="pill-bg" x="148" y="232" width="72" height="24" rx="6"/><text class="sans pill-tx" x="184" y="248">VS Code</text>
+  <rect class="pill-bg" x="228" y="232" width="56" height="24" rx="6"/><text class="sans pill-tx" x="256" y="248">Vitest</text>
+
+  <!-- Row 3 Right: DevOps & Cloud -->
+  <circle class="dot-v" cx="469" cy="214" r="3"/>
+  <text class="serif cat" x="480" y="219">DevOps &amp; cloud</text>
+  <text class="sans kicker" x="854" y="218">06</text>
+  <rect class="pill-bg" x="464" y="232" width="114" height="24" rx="6"/><text class="sans pill-tx" x="521" y="248">GitHub Actions</text>
+  <rect class="pill-bg" x="586" y="232" width="58" height="24" rx="6"/><text class="sans pill-tx" x="615" y="248">Azure</text>
+  <rect class="pill-bg" x="652" y="232" width="60" height="24" rx="6"/><text class="sans pill-tx" x="682" y="248">Vercel</text>
+</svg>

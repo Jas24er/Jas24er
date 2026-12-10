@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="176" viewBox="0 0 428 176" role="img" aria-labelledby="title desc">
+  <title id="title">Plate 02: VisionBites</title>
+  <desc id="desc">AI meal planning and linear inventory optimization for Panamanian kitchens using Gemma 4. Built with Python, Streamlit, Gemma 4, PuLP.</desc>
+  <defs>
+    <linearGradient id="bgLight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8f6f1"/>
+      <stop offset="100%" stop-color="#f2eee4"/>
+    </linearGradient>
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#19202a"/>
+      <stop offset="100%" stop-color="#141921"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans  { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .serif { font-family: Georgia, "Times New Roman", serif; }
+    .card  { fill: url(#bgLight); stroke: #d8d1c3; stroke-width: 1.2; }
+    .num   { font-size: 11px; font-weight: 700; letter-spacing: 1.6px; fill: #3b6a92; }
+    .badge-bg { fill: #eee8da; stroke: #d8d1c3; stroke-width: 1; }
+    .badge-tx { font-size: 10px; font-weight: 600; letter-spacing: 0.6px; fill: #6b5f52; text-anchor: middle; }
+    .title { font-size: 24px; fill: #1f2328; }
+    .desc  { font-size: 13px; fill: #59636e; }
+    .pill-bg { fill: #efeae0; stroke: #dcd4c4; stroke-width: 1; }
+    .pill-tx { font-size: 11px; font-weight: 500; fill: #3b424c; text-anchor: middle; }
+    .arrow { fill: none; stroke: #59636e; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; animation: nudge 5.5s cubic-bezier(.22, 1, .36, 1) 0.8s infinite; }
+
+    @media (prefers-color-scheme: dark) {
+      .card     { fill: url(#bgDark); stroke: #2f3742; }
+      .num      { fill: #5d94c2; }
+      .badge-bg { fill: #202834; stroke: #343e4c; }
+      .badge-tx { fill: #9198a1; }
+      .title    { fill: #e6edf3; }
+      .desc     { fill: #9198a1; }
+      .pill-bg  { fill: #1c232e; stroke: #303947; }
+      .pill-tx  { fill: #c9d1d9; }
+      .arrow    { stroke: #9198a1; }
+    }
+
+    @keyframes nudge {
+      0%, 24%, 100% { transform: translate(0, 0); }
+      8%, 14%       { transform: translate(2px, -2px); }
+    }
+    @media (prefers-reduced-motion: reduce) { .arrow { animation: none; transform: none; } }
+  </style>
+
+  <rect class="card" x="0.6" y="0.6" width="426.8" height="174.8" rx="14"/>
+  <text class="sans num" x="24" y="34">02</text>
+  <rect class="badge-bg" x="50" y="20" width="84" height="20" rx="10"/>
+  <text class="sans badge-tx" x="92" y="33.5">HACKATHON</text>
+  <path class="arrow" d="M394 35 L404 25 M396 25 H404 V33"/>
+
+  <text class="serif title" x="24" y="72">VisionBites</text>
+  <text class="sans desc" x="24" y="98">AI meal planning and linear inventory optimization</text>
+  <text class="sans desc" x="24" y="117">for Panamanian kitchens, powered by Gemma 4.</text>
+
+  <rect class="pill-bg" x="24" y="136" width="60" height="22" rx="6"/>
+  <text class="sans pill-tx" x="54" y="150.5">Python</text>
+
+  <rect class="pill-bg" x="92" y="136" width="72" height="22" rx="6"/>
+  <text class="sans pill-tx" x="128" y="150.5">Streamlit</text>
+
+  <rect class="pill-bg" x="172" y="136" width="72" height="22" rx="6"/>
+  <text class="sans pill-tx" x="208" y="150.5">Gemma 4</text>
+
+  <rect class="pill-bg" x="252" y="136" width="48" height="22" rx="6"/>
+  <text class="sans pill-tx" x="276" y="150.5">PuLP</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="176" viewBox="0 0 428 176" role="img" aria-labelledby="title desc">
+  <title id="title">Plate 04: ScholarFlow</title>
+  <desc id="desc">Private academic portal for UTP students: courses, assignments, attendance, GPA, community and marketplace. Built with Next.js, TypeScript, PostgreSQL, Prisma.</desc>
+  <defs>
+    <linearGradient id="bgLight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8f6f1"/>
+      <stop offset="100%" stop-color="#f2eee4"/>
+    </linearGradient>
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#19202a"/>
+      <stop offset="100%" stop-color="#141921"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans  { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .serif { font-family: Georgia, "Times New Roman", serif; }
+    .card  { fill: url(#bgLight); stroke: #d8d1c3; stroke-width: 1.2; }
+    .num   { font-size: 11px; font-weight: 700; letter-spacing: 1.6px; fill: #7a6f62; }
+    .badge-bg { fill: #eee8da; stroke: #d8d1c3; stroke-width: 1; }
+    .badge-tx { font-size: 10px; font-weight: 600; letter-spacing: 0.6px; fill: #7a6f62; text-anchor: middle; }
+    .title { font-size: 24px; fill: #1f2328; }
+    .desc  { font-size: 13px; fill: #59636e; }
+    .pill-bg { fill: #efeae0; stroke: #dcd4c4; stroke-width: 1; }
+    .pill-tx { font-size: 11px; font-weight: 500; fill: #3b424c; text-anchor: middle; }
+
+    @media (prefers-color-scheme: dark) {
+      .card     { fill: url(#bgDark); stroke: #2f3742; }
+      .num      { fill: #7d8590; }
+      .badge-bg { fill: #202834; stroke: #343e4c; }
+      .badge-tx { fill: #7d8590; }
+      .title    { fill: #e6edf3; }
+      .desc     { fill: #9198a1; }
+      .pill-bg  { fill: #1c232e; stroke: #303947; }
+      .pill-tx  { fill: #c9d1d9; }
+    }
+  </style>
+
+  <rect class="card" x="0.6" y="0.6" width="426.8" height="174.8" rx="14"/>
+  <text class="sans num" x="24" y="34">04</text>
+  <rect class="badge-bg" x="50" y="20" width="66" height="20" rx="10"/>
+  <text class="sans badge-tx" x="83" y="33.5">PRIVATE</text>
+
+  <text class="serif title" x="24" y="72">ScholarFlow</text>
+  <text class="sans desc" x="24" y="98">Academic portal for UTP students: courses,</text>
+  <text class="sans desc" x="24" y="117">attendance, GPA, community &amp; marketplace.</text>
+
+  <rect class="pill-bg" x="24" y="136" width="64" height="22" rx="6"/>
+  <text class="sans pill-tx" x="56" y="150.5">Next.js</text>
+
+  <rect class="pill-bg" x="96" y="136" width="78" height="22" rx="6"/>
+  <text class="sans pill-tx" x="135" y="150.5">TypeScript</text>
+
+  <rect class="pill-bg" x="182" y="136" width="84" height="22" rx="6"/>
+  <text class="sans pill-tx" x="224" y="150.5">PostgreSQL</text>
+
+  <rect class="pill-bg" x="274" y="136" width="60" height="22" rx="6"/>
+  <text class="sans pill-tx" x="304" y="150.5">Prisma</text>
+</svg>
