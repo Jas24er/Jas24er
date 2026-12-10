@@ -1,32 +1,9 @@
-### Hi, I'm Edgar 👋
+<img src="assets/header.jpg" width="100%" alt="Edgar Saldaña, software engineering student in Panamá. I build web software from the database up to the screen, and I'm looking for my first internship. Beside it, Hokusai's print In the Mountains of Tōtōmi Province, showing sawyers cutting a giant log by hand.">
 
-Software Engineering student and full-stack developer. I build web systems with **TypeScript, React, Java and SQL Server**, and lately I spend most of my time on tooling for AI coding agents — specifically, making them prove their work instead of just claiming it's done.
+<a href="https://github.com/Jas24er/Lp2-final-project"><img src="assets/work.jpg" width="100%" alt="Work. Plate I: stoNcksWeb, inventory for small shops with roles, a record of every stock movement and a dashboard that warns before something runs out (Java, SQL Server, React), paired with Hiroshige's Lumber Yard at Fukagawa. Plate II, in progress: Kiozci, live inventory for businesses with several stores, each with its own small online shop (TypeScript, React, PWA), paired with Hiroshige's Suruga Street."></a>
 
----
+<img src="assets/tools.png" width="100%" alt="Tools I use: TypeScript, React, Node.js, Java, SQL Server, Tailwind, Vite, Maven, Vitest, GitHub Actions.">
 
-#### What I'm building
+<img src="assets/end.png" width="100%" alt="Write to me at edgarjaser1790@gmail.com. Prints by Katsushika Hokusai and Utagawa Hiroshige, public domain, The Metropolitan Museum of Art (Open Access).">
 
-**[MetaSkill](https://github.com/Jas24er/MetaSkill)** — a verification layer for AI coding agents (Claude Code, Codex, Antigravity).
-
-Before work starts, the agent writes a short contract of checkable requirements; during the work, every step runs its check; at the end, an independent reviewer produces an evidence report where each requirement is `verified`, `pending` or `blocked`.
-
-<sub>TypeScript · Node.js · Zod · Vitest · GitHub Actions — early demo, v0.2</sub>
-
-**[stoNcksWeb](https://github.com/Jas24er/Lp2-final-project)** — inventory management system for small businesses.
-
-Stored-procedure-driven backend, role-based access, FIFO stock movements with reversals, and a KPI dashboard with low-stock alerts.
-
-<sub>Java 17 · Jakarta EE 10 · Tomcat · SQL Server · React 19</sub>
-
----
-
-#### Stack
-
-- **Languages:** TypeScript, JavaScript, Java, T-SQL
-- **Frontend:** React, Vite, Tailwind CSS
-- **Backend:** Node.js, Jakarta EE (Servlets/JSP), Maven
-- **Data & testing:** SQL Server, Zod, Vitest, GitHub Actions
-
----
-
-📫 [edgarjaser1790@gmail.com](mailto:edgarjaser1790@gmail.com)
+<p align="center"><a href="mailto:edgarjaser1790@gmail.com">edgarjaser1790@gmail.com</a></p>
