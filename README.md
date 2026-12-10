@@ -2,7 +2,7 @@
 
 # Hi, I'm Edgar Saldaña 👋
 
-**Full-Stack Developer & AI Tooling Builder**
+**Software Engineering Student · Full-Stack Developer & AI Tooling Builder**
 
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:edgarjaser1790@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jas24er)
@@ -13,7 +13,9 @@
 
 ### About Me
 
-I build full-stack web applications and developer tools with a focus on **type safety, clean architecture, and verifiable AI workflows**.
+I'm a **Software Engineering student** passionate about building full-stack web applications and developer tools with a focus on **type safety, clean architecture, and verifiable AI workflows**.
+
+- 🎓 Studying **Software Engineering** while applying solid OOP, database, and web architecture principles in real projects.
 
 - 🔭 Currently building **[MetaSkill](https://github.com/Jas24er/MetaSkill)** — a contract-based verification & evidence-report framework for AI coding agents.
 - 💻 Working across the stack with **TypeScript, React, Node.js, Java (Jakarta EE), and SQL Server**.
