@@ -3,9 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/banner.jpg" width="600" alt="Hokusai's woodblock print In the Mountains of Tōtōmi Province: sawyers cutting a giant log by hand, with Mount Fuji behind them.">
-  <br>
-  <sub>Katsushika Hokusai, <i>In the Mountains of Tōtōmi Province</i>, c. 1830–33 · public domain, The Metropolitan Museum of Art</sub>
+  <img src="assets/flow.svg" width="100%" alt="How I build: database (PostgreSQL, SQL Server), then API (Node.js, Jakarta EE), then interface (React, Next.js).">
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="">
@@ -14,7 +12,6 @@
 
 - 🎓 Software engineering student in Panamá
 - 🛠️ I build web software end to end, from the database up to the screen
-- 🌱 Looking for my first internship
 - 💬 Spanish (native) · English
 
 ## 📦 Projects
