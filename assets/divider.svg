@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="28" viewBox="0 0 880 28" role="img" aria-label="Wave divider">
+  <!-- Tokens: indigo #3b6a92 and vermilion #c8452c from hero.svg; slow linear drift, static with reduced motion. -->
+  <style>
+    .wave { fill: none; stroke-linecap: round; animation: drift 9s linear infinite; }
+    .back { stroke: #3b6a92; stroke-width: 1.5; opacity: .35; animation-duration: 14s; }
+    .front { stroke: #3b6a92; stroke-width: 2; opacity: .75; }
+    @keyframes drift { from { transform: translateX(-60px); } to { transform: translateX(0); } }
+    @media (prefers-reduced-motion: reduce) { .wave { animation: none; } }
+  </style>
+  <path class="wave back" d="M-90 18 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0"/>
+  <path class="wave front" d="M-60 12 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0 q 15 -7 30 0 t 30 0"/>
+  <circle cx="440" cy="14" r="4" fill="#c8452c"/>
+</svg>

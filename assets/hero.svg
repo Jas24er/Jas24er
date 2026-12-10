@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200" role="img" aria-labelledby="title desc">
+  <title id="title">Hey, I'm Edgar Saldaña</title>
+  <desc id="desc">Software engineering student and full-stack developer in Panamá, building from the database up to the screen.</desc>
+  <!--
+    Tokens (shared with divider.svg)
+      text      light #1f2328 / dark #e6edf3     (GitHub foreground)
+      muted     light #59636e / dark #9198a1
+      vermilion #c8452c   indigo #3b6a92        (taken from the Hokusai banner)
+      motion    enter 900ms cubic-bezier(.2,.7,.2,1) · draw 1200ms ease-out · loops >= 12s
+      reduced motion: everything static and visible
+  -->
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; text-anchor: middle; }
+    .hey  { font-size: 20px; fill: #59636e; }
+    .name { font-size: 56px; font-weight: 600; letter-spacing: -1.5px; fill: #1f2328; }
+    .role { font-size: 20px; fill: #59636e; }
+    .brush { fill: none; stroke: #c8452c; stroke-width: 4; stroke-linecap: round; }
+    @media (prefers-color-scheme: dark) {
+      .hey, .role { fill: #9198a1; }
+      .name { fill: #e6edf3; }
+    }
+
+    .enter { opacity: 0; animation: enter 900ms cubic-bezier(.2,.7,.2,1) forwards; }
+    .enter.late { animation-delay: 150ms; }
+    @keyframes enter { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+
+    .brush { stroke-dasharray: 240; stroke-dashoffset: 240; animation: draw 1200ms ease-out 600ms forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+
+    .role { opacity: 0; animation: cycle 12s ease-in-out infinite; animation-delay: 900ms; }
+    .role.r2 { animation-delay: 4900ms; }
+    .role.r3 { animation-delay: 8900ms; }
+    @keyframes cycle {
+      0%        { opacity: 0; transform: translateY(8px); }
+      5%, 29%   { opacity: 1; transform: none; }
+      34%, 100% { opacity: 0; transform: translateY(-8px); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .enter, .brush, .role { animation: none; opacity: 1; transform: none; stroke-dashoffset: 0; }
+      .role.r2, .role.r3 { opacity: 0; }
+    }
+  </style>
+
+  <text class="hey enter" x="440" y="52">Hey 👋 I'm</text>
+  <text class="name enter late" x="440" y="114">Edgar Saldaña</text>
+  <path class="brush" d="M330 136 q 27 -9 55 0 t 55 0 t 55 0 t 55 0"/>
+  <text class="role r1" x="440" y="182">Software engineering student in Panamá</text>
+  <text class="role r2" x="440" y="182">Full-stack developer · TypeScript, React, Java</text>
+  <text class="role r3" x="440" y="182">Building from the database up to the screen</text>
+</svg>

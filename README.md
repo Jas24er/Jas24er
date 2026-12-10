@@ -1,10 +1,14 @@
-<h1 align="center">Hey 👋 I'm Edgar Saldaña</h1>
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Hey, I'm Edgar Saldaña: software engineering student and full-stack developer in Panamá, building from the database up to the screen.">
+</p>
 
 <p align="center">
   <img src="assets/banner.jpg" width="600" alt="Hokusai's woodblock print In the Mountains of Tōtōmi Province: sawyers cutting a giant log by hand, with Mount Fuji behind them.">
   <br>
   <sub>Katsushika Hokusai, <i>In the Mountains of Tōtōmi Province</i>, c. 1830–33 · public domain, The Metropolitan Museum of Art</sub>
 </p>
+
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## 🧑‍💻 About me
 
@@ -51,6 +55,8 @@
 **Tools**<br>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,vitest" height="40" alt="Git, GitHub, VS Code, Vitest"><br>
 <sub>Git · GitHub · VS Code · Vitest</sub>
+
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## 📫 Connect with me
 
