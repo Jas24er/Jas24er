@@ -8,13 +8,13 @@
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-## 🧑‍💻 About me
+## About me
 
-- 🎓 Software engineering student in Panamá
-- 🛠️ I build web software end to end, from the database up to the screen
-- 💬 Spanish (native) · English
+- Software engineering student in Panamá
+- I build web software end to end, from the database up to the screen
+- Spanish (native) · English
 
-## 📦 Projects
+## Projects
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
@@ -23,11 +23,11 @@
 | [**stoNcksWeb**](https://github.com/Jas24er/Lp2-final-project) | Inventory for small shops: user roles, every stock movement on record, low-stock alerts on a dashboard | Java · Jakarta EE · SQL Server · React |
 | **Kiozci** <sub>private · in progress</sub> | Live inventory for businesses with several stores, each with its own online shop | TypeScript · React · PWA |
 
-## 📊 Languages I use most
+## Languages I use most
 
 <img alt="Most used languages across Edgar's public repositories" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Jas24er&layout=compact&hide_border=true&bg_color=00000000&title_color=7d8590&text_color=7d8590&langs_count=6">
 
-## 🛠️ Languages & tools
+## Languages & tools
 
 **Programming languages**<br>
 <img src="https://skillicons.dev/icons?i=ts,js,java" height="40" alt="TypeScript, JavaScript, Java"><br>
@@ -55,6 +55,6 @@
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-## 📫 Connect with me
+## Connect with me
 
-✉️ [edgarjaser1790@gmail.com](mailto:edgarjaser1790@gmail.com)
+[edgarjaser1790@gmail.com](mailto:edgarjaser1790@gmail.com)
