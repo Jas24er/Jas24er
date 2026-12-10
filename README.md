@@ -1,111 +1,28 @@
-<div align="center">
+### Hi, I'm Edgar 👋
 
-<!-- Header Banner -->
-<img src="./assets/header.svg" width="100%" alt="Edgar Saldaña — Software Engineering Student & Full-Stack Developer" />
-
-<!-- Dynamic Typing Subtitle -->
-<a href="https://github.com/Jas24er">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+verifiable+workflows+for+AI+coding+agents;Full-Stack+Systems+%3A+TypeScript+%C2%B7+React+%C2%B7+Java;Clean+Architecture+%C2%B7+Type+Safety+%C2%B7+Automated+Testing" alt="Typing SVG" />
-</a>
-
-<br/>
-
-[![Email](https://img.shields.io/badge/Email-edgarjaser1790%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:edgarjaser1790@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Jas24er-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jas24er)
-![Profile Views](https://komarev.com/ghpvc/?username=Jas24er&style=for-the-badge&color=4338ca)
-
-</div>
+Software Engineering student and full-stack developer. I build web systems with **TypeScript, React, Java and SQL Server**, and lately I spend most of my time on tooling for AI coding agents — specifically, making them prove their work instead of just claiming it's done.
 
 ---
 
-### `whoami`
+#### What I'm building
 
-```ts
-const edgar = {
-  role: "Software Engineering Student & Full-Stack Builder",
-  focus: ["AI Agent Tooling", "Full-Stack Web Systems", "Type-Safe APIs"],
-  currentProject: "MetaSkill — Contract-based verification CLI for AI agents",
-  architecture: ["Jakarta EE / Servlets", "SQL Server Stored Procedures", "React + TypeScript"],
-  contact: "edgarjaser1790@gmail.com"
-};
-```
+**[MetaSkill](https://github.com/Jas24er/MetaSkill)** — a verification layer for AI coding agents (Claude Code, Codex, Antigravity).
+Before work starts, the agent writes a short contract of checkable requirements; during the work, every step runs its check; at the end, an independent reviewer produces an evidence report where each requirement is `verified`, `pending` or `blocked`.
+`TypeScript` `Node.js` `Zod` `Vitest` `GitHub Actions` · *early demo, v0.2*
 
-- 🎓 **Software Engineering Student** applying OOP, relational database design, and clean architecture in production-grade projects.
-- 🔭 **Creator of [MetaSkill](https://github.com/Jas24er/MetaSkill)** — ensuring AI coding agents (*Claude Code, Codex, Antigravity*) don't claim *"done"* without verifiable evidence reports.
-- 🏗️ **Full-Stack Developer** experienced across **TypeScript / Node.js / React** and **Java 17 / Jakarta EE / SQL Server**.
+**[stoNcksWeb](https://github.com/Jas24er/Lp2-final-project)** — inventory management system for small businesses.
+Stored-procedure-driven backend, role-based access, FIFO stock movements with reversals, and a KPI dashboard with low-stock alerts.
+`Java 17` `Jakarta EE 10` `Tomcat` `SQL Server` `React 19`
 
 ---
 
-### Tech Stack
+#### Stack
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=ts,js,java,react,vite,tailwind,nodejs,maven,vitest,githubactions,git,github,vscode&perline=13" alt="Tech Stack" />
-
-</div>
-
-<details>
-<summary><b>View Detailed Stack Breakdown</b></summary>
-<br/>
-
-| Layer | Technologies |
-| :--- | :--- |
-| **Languages** | TypeScript, JavaScript (ES2023+), Java 17, SQL (T-SQL) |
-| **Frontend** | React 19, Vite, Tailwind CSS v4, Chart.js, JSP / JSTL |
-| **Backend** | Node.js, Jakarta EE 10 (Servlets 6.0), Apache Tomcat 10.1, Maven |
-| **Database & Validation** | Microsoft SQL Server (Stored Procedures, JDBC), Zod, jBCrypt |
-| **Testing & CI/CD** | Vitest, GitHub Actions |
-
-</details>
+**Languages** — TypeScript, JavaScript, Java, T-SQL
+**Frontend** — React, Vite, Tailwind CSS
+**Backend** — Node.js, Jakarta EE (Servlets/JSP), Maven
+**Data & testing** — SQL Server, Zod, Vitest, GitHub Actions
 
 ---
 
-### Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/Jas24er/MetaSkill">MetaSkill</a></h3>
-      <p><b>Verifiable execution &amp; evidence-report framework for AI coding agents.</b></p>
-      <ul>
-        <li>Enforces <i>Before (contract) · During (verifiable steps) · After (independent review)</i></li>
-        <li>Built with <b>TypeScript, Node.js, Zod, Commander &amp; Vitest</b></li>
-        <li>Includes CLI, schemas, playbooks &amp; GitHub Action integration</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📦 <a href="https://github.com/Jas24er/Lp2-final-project">stoNcksWeb</a></h3>
-      <p><b>Full-stack web inventory management system with analytics &amp; RBAC.</b></p>
-      <ul>
-        <li>FIFO stock movements, reversals &amp; Chart.js analytics dashboard</li>
-        <li>Built with <b>Java 17 (Jakarta EE 10), Tomcat 10.1 &amp; SQL Server</b></li>
-        <li>Stored-procedure-driven backend + BCrypt auth &amp; <code>frontend/</code> React 19 workspace</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
----
-
-### GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats-fast.vercel.app/api?username=Jas24er&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" height="175" alt="GitHub Stats" />
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Jas24er&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" height="175" alt="Top Languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Jas24er&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
-
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jas24er&theme=tokyonight" width="95%" alt="Profile Summary & Activity" />
-
-</div>
-
----
-
-<div align="center">
-  <img src="./assets/footer.svg" width="100%" alt="" />
-</div>
+📫 [edgarjaser1790@gmail.com](mailto:edgarjaser1790@gmail.com)
