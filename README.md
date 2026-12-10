@@ -17,15 +17,14 @@
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
+| **ScholarFlow** <sub>private</sub> | Academic portal for UTP students: courses, assignments, schedules, attendance, grade average, community, marketplace and PRO subscriptions | Next.js · TypeScript · PostgreSQL · Prisma |
+| [**MetaSkill**](https://github.com/Jas24er/MetaSkill) <sub>early demo</sub> | Makes AI coding agents prove their work: a short contract of checkable requirements, a check for every step and an evidence report at the end | TypeScript · Node.js · Zod · Vitest |
 | [**stoNcksWeb**](https://github.com/Jas24er/Lp2-final-project) | Inventory for small shops: user roles, every stock movement on record, low-stock alerts on a dashboard | Java · Jakarta EE · SQL Server · React |
 | **Kiozci** <sub>private · in progress</sub> | Live inventory for businesses with several stores, each with its own online shop | TypeScript · React · PWA |
 
 ## 📊 Languages I use most
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Jas24er&layout=compact&theme=github_dark&hide_border=true&bg_color=00000000&langs_count=6">
-  <img alt="Most used languages across Edgar's public repositories" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Jas24er&layout=compact&theme=default&hide_border=true&bg_color=00000000&langs_count=6">
-</picture>
+<img alt="Most used languages across Edgar's public repositories" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Jas24er&layout=compact&hide_border=true&bg_color=00000000&title_color=7d8590&text_color=7d8590&langs_count=6">
 
 ## 🛠️ Languages & tools
 
@@ -34,16 +33,16 @@
 <sub>TypeScript · JavaScript · Java</sub>
 
 **Frontend**<br>
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css" height="40" alt="React, Vite, Tailwind CSS, HTML, CSS"><br>
-<sub>React · Vite · Tailwind CSS · HTML · CSS</sub>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,html,css" height="40" alt="React, Next.js, Vite, Tailwind CSS, HTML, CSS"><br>
+<sub>React · Next.js · Vite · Tailwind CSS · HTML · CSS</sub>
 
 **Backend**<br>
 <img src="https://skillicons.dev/icons?i=nodejs,maven" height="40" alt="Node.js, Maven"><br>
 <sub>Node.js · Maven · Apache Tomcat · Jakarta EE</sub>
 
 **Database**<br>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="40" alt="Microsoft SQL Server"><br>
-<sub>Microsoft SQL Server</sub>
+<img src="https://skillicons.dev/icons?i=postgres,prisma" height="40" alt="PostgreSQL, Prisma"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="40" alt="Microsoft SQL Server"><br>
+<sub>PostgreSQL · Prisma · Microsoft SQL Server</sub>
 
 **DevOps & cloud**<br>
 <img src="https://skillicons.dev/icons?i=githubactions,azure,vercel" height="40" alt="GitHub Actions, Azure, Vercel"><br>
